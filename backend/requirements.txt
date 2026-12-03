@@ -1,9 +1,9 @@
-fastapi==0.141.1
-uvicorn[standard]==0.53.0
-pydantic-settings==2.15.0
-python-multipart==0.0.32
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic-settings==2.16.3
+python-multipart==0.0.34
 chromadb==1.5.9
-httpx==0.28.1
-pytest==9.1.1
-pytest-asyncio==1.4.0
-anyio==4.15.1
+httpx==0.29.0
+pytest==9.2.0
+pytest-asyncio==1.5.0
+anyio==4.16.0
